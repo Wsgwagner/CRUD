@@ -1,0 +1,26 @@
+﻿<Window x:Class="UI.Cadastro"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:UI"
+        mc:Ignorable="d"
+        
+        Height="550" Width="400" ResizeMode="NoResize" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <TextBlock HorizontalAlignment="Center" Margin="20" FontWeight="Bold" FontSize="22" Text="CADASTRAR USUÁRIO" VerticalAlignment="Top"/>
+        <Label Content="Nome" HorizontalAlignment="Left" Margin="40,54,0,0" VerticalAlignment="Top"/>
+        <TextBox Name="boxNome" MaxLength="40" Margin="40,96,40,0" TextWrapping="NoWrap"  VerticalAlignment="Top"/>
+        <Label Content="Email" HorizontalAlignment="Left" Margin="40,131,0,0" VerticalAlignment="Top"/>
+        <TextBox Name="boxEmail" MaxLength="40" Margin="40,168,40,0" TextWrapping="NoWrap"  VerticalAlignment="Top"/>
+        <Label Content="Senha" HorizontalAlignment="Left" Margin="43,198,0,0" VerticalAlignment="Top"/>
+        <PasswordBox Name="boxPass" MaxLength="20" Height="30" Margin="40,235,40,0"  VerticalAlignment="Top"/>
+        <Label Content="Repetir Senha" HorizontalAlignment="Left" Margin="40,270,0,0" VerticalAlignment="Top"/>
+        <PasswordBox Name="boxReptPass" MaxLength="20" Height="30" Margin="40,312,40,0"  VerticalAlignment="Top"/>
+        <Button Content="Cadastrar" Margin="40,347,40,0" VerticalAlignment="Top" Click="btnCadastro" />
+        <Button Content="Voltar" IsCancel="True" Margin="40,435,40,0" VerticalAlignment="Top"/>
+        <Button Content="Usuários Cadastrados" Margin="40,391,40,0" VerticalAlignment="Top" Width="320" Click="Button_Click_1"/>
+        
+
+    </Grid>
+</Window>
